@@ -1,0 +1,143 @@
+[
+  {
+    "title": "Study session complete 🎉",
+    "message": "Great job! Take a short break before the next round."
+  },
+  {
+    "title": "Focus time done ✅",
+    "message": "You earned this rest — stretch, breathe, relax."
+  },
+  {
+    "title": "Great work! 🙌",
+    "message": "Step away for a bit, you’ll come back sharper."
+  },
+  {
+    "title": "You did it! 🏆",
+    "message": "Break time: refresh your mind and body."
+  },
+  {
+    "title": "Pomodoro finished ⏰",
+    "message": "Congrats, that’s another focus block down!"
+  },
+  {
+    "title": "Break time unlocked 🍵",
+    "message": "Rest now, next session will be easier."
+  },
+  {
+    "title": "Well played 👏",
+    "message": "Small pause = big energy for the next round."
+  },
+  {
+    "title": "Task round complete 💡",
+    "message": "You stayed focused — now enjoy your break."
+  },
+  { "title": "Focus session ended 🔒", "message": "Take 5, you deserve it." },
+  {
+    "title": "Time to recharge 🔋",
+    "message": "Recharge and get ready to crush the next session."
+  },
+
+  {
+    "title": "Block finished 📚",
+    "message": "Knowledge loaded — time to refresh."
+  },
+  {
+    "title": "Round complete 🔔",
+    "message": "A short pause will boost your energy."
+  },
+  {
+    "title": "Session wrapped 🎯",
+    "message": "You stayed on task, now take a breather."
+  },
+  { "title": "Focus win 🧠", "message": "Reward yourself with a mini break." },
+  {
+    "title": "Checkpoint reached 🏁",
+    "message": "Pause and reset for the next run."
+  },
+  { "title": "Effort rewarded 🌟", "message": "Step back and relax a bit." },
+  {
+    "title": "Brain rest needed 💤",
+    "message": "A short pause will keep you sharp."
+  },
+  { "title": "Task cleared ✔️", "message": "You earned some calm time." },
+  { "title": "Session victory 🥇", "message": "Stand up, stretch, hydrate." },
+  {
+    "title": "Pomodoro win 🎲",
+    "message": "Take a break and recharge your focus."
+  },
+
+  {
+    "title": "Round finished 🔄",
+    "message": "A quick pause prepares you for the next."
+  },
+  {
+    "title": "Focus streak broken ⏳",
+    "message": "Time to let your brain rest."
+  },
+  {
+    "title": "Session done 🔔",
+    "message": "Celebrate the progress with a break."
+  },
+  { "title": "Well earned rest 🌴", "message": "Pause before diving back in." },
+  { "title": "Focus complete 🧩", "message": "Enjoy your mini-vacation." },
+  { "title": "Checkpoint cleared 🗝️", "message": "Breathe, stretch, smile." },
+  {
+    "title": "Round success 🌞",
+    "message": "Give yourself a short moment of peace."
+  },
+  {
+    "title": "Focus achieved 🧘",
+    "message": "Recharge before the next challenge."
+  },
+  { "title": "Stage done 🎬", "message": "Take five, you’ve earned it." },
+  { "title": "Break available 🎁", "message": "Enjoy this small reward." },
+
+  {
+    "title": "Session victory lap 🏃",
+    "message": "Cool down before the next sprint."
+  },
+  {
+    "title": "Work block ended 🗓️",
+    "message": "A sip of water and a stretch will help."
+  },
+  { "title": "Good focus 👓", "message": "Let your eyes rest for a bit." },
+  {
+    "title": "Effort complete 💪",
+    "message": "Recover energy for the next round."
+  },
+  { "title": "Time’s up ⏲️", "message": "Breaks help you last longer." },
+  { "title": "Study win 📖", "message": "Step back, relax your mind." },
+  { "title": "Task complete 📌", "message": "Celebrate the small victories." },
+  {
+    "title": "Work chunk done 🪴",
+    "message": "Stretch and breathe fresh air."
+  },
+  { "title": "Focus target hit 🎯", "message": "Now it’s break o’clock." },
+  { "title": "Pomodoro checkpoint 🥤", "message": "Refuel with water or tea." },
+
+  {
+    "title": "Block cleared 🛠️",
+    "message": "Short rest will sharpen your tools."
+  },
+  { "title": "Round end 🔚", "message": "Your mind deserves calm." },
+  {
+    "title": "Progress saved 💾",
+    "message": "Take a breather, like saving a game."
+  },
+  {
+    "title": "Level complete 🎮",
+    "message": "Pause before the next challenge."
+  },
+  { "title": "Stage cleared 🪙", "message": "Collect your reward: a break." },
+  { "title": "Focus goal met 🎓", "message": "Smile, you’ve worked well." },
+  { "title": "Time reward ⌛", "message": "Use this break wisely." },
+  { "title": "Session clear 🧾", "message": "Relax, your effort counts." },
+  {
+    "title": "Effort milestone 🚀",
+    "message": "Cool down and prepare for lift-off again."
+  },
+  {
+    "title": "Victory break 🏖️",
+    "message": "Rest and recharge your mental battery."
+  }
+]
