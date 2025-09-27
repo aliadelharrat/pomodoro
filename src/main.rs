@@ -4,7 +4,12 @@ use crossterm::{
 };
 use notify_rust::Notification;
 use serde::{Deserialize, Serialize};
-use std::{fs, io::stdout, thread, time};
+use std::{
+    env, fs,
+    io::{self, stdout},
+    process::exit,
+    thread, time,
+};
 
 #[derive(Serialize, Deserialize, PartialEq)]
 enum Phase {
@@ -39,7 +44,7 @@ impl Pomodoro {
         }
     }
 
-    fn start(&mut self) {
+    fn start(&mut self, duration: u32) {
         let phase = if self.focus_time == 0 {
             Phase::Focus
         } else if self.phase == Phase::Focus && self.focus_time % 4 != 0 {
@@ -52,16 +57,16 @@ impl Pomodoro {
 
         let time = if self.time == 0 {
             match phase {
-                Phase::Focus => 1500,
-                Phase::Break => 300,
-                Phase::LongBreak => 900,
-                // TESTING PURPOSES
-                // Phase::Focus => 3,
-                // Phase::Break => 2,
-                // Phase::LongBreak => 2,
+                // This is not correct time, it's only for TESTING PURPOSES
+                Phase::Focus => duration,
+                Phase::Break => 2,
+                Phase::LongBreak => 5,
+                // Phase::Focus => duration,
+                // Phase::Break => 300,
+                // Phase::LongBreak => 900,
             }
         } else {
-            self.time
+            self.time.try_into().unwrap()
         };
 
         self.phase = phase;
@@ -77,8 +82,37 @@ impl Pomodoro {
 static mut TIME_PTR: *mut u32 = std::ptr::null_mut();
 
 fn main() {
+    let short_flag = env::args().nth(1);
+    let mut is_short = false;
+    if let Some(a) = short_flag {
+        if a == "--short" || a == "-s" {
+            is_short = true
+        } else if a == "--clear" || a == "-c" {
+            let path = "./pomodoro.json";
+
+            clear_terminal();
+            println!("Are you sure you want to delete '{}'? [y/n]", path);
+            let confirmation = get_user_choice(get_user_input());
+
+            if confirmation {
+                match fs::remove_file(path) {
+                    Ok(_) => {
+                        println!("deleted '{}'", path);
+                        exit(0);
+                    }
+                    Err(e) => {
+                        eprintln!("Failed to delete file: '{}' because {}", path, e);
+                        exit(1);
+                    }
+                }
+            } else {
+                exit(0);
+            }
+        }
+    }
     let mut pomodoro = load_pomodoro();
-    pomodoro.start();
+    let duration = if is_short { 300 } else { 1500 };
+    pomodoro.start(duration);
 
     unsafe {
         TIME_PTR = &mut pomodoro.time;
@@ -198,5 +232,19 @@ fn load_pomodoro() -> Pomodoro {
     match fs::read_to_string("./pomodoro.json") {
         Ok(string) => serde_json::from_str(&string).unwrap(),
         Err(_) => Pomodoro::new(),
+    }
+}
+
+fn get_user_input() -> String {
+    let mut buffer = String::new();
+    io::stdin().read_line(&mut buffer).unwrap();
+    buffer.trim().to_string()
+}
+
+fn get_user_choice(str: String) -> bool {
+    if str.to_lowercase() == "y" || str.to_lowercase() == "yes" {
+        true
+    } else {
+        false
     }
 }
