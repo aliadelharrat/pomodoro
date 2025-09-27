@@ -58,12 +58,12 @@ impl Pomodoro {
         let time = if self.time == 0 {
             match phase {
                 // This is not correct time, it's only for TESTING PURPOSES
-                Phase::Focus => duration,
-                Phase::Break => 2,
-                Phase::LongBreak => 5,
                 // Phase::Focus => duration,
-                // Phase::Break => 300,
-                // Phase::LongBreak => 900,
+                // Phase::Break => 2,
+                // Phase::LongBreak => 5,
+                Phase::Focus => duration,
+                Phase::Break => 300,
+                Phase::LongBreak => 900,
             }
         } else {
             self.time.try_into().unwrap()
